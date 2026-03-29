@@ -1,0 +1,34 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+terraform.tfvars
+terraform.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+.terraform.rc
+terraform.rc
+.terraform.tfstate.backup
+.terraform.tfstate.d/
+**/.DS_Store
+**/Thumbs.db
+*.log
+*.pem
+.idea/
+.vscode/
+*.iml
+
+# Local OS files
+.DS_Store
+Thumbs.db
+
+# Ignore generated files
+*.zip
+*.tar.gz
+*.tgz
+*.bak
+*.swp
